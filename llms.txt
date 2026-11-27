@@ -16,7 +16,7 @@ LIKaNONは、個人事業主・小規模店舗の集客支援を専門とする�
 - [HP＋Instagram セット運用](https://likanon.com/hp-instagram-set.html): 主力サービスの詳細と業種別想定シナリオ
 - [代表プロフィール](https://likanon.com/about.html): 原野玲未のプロフィール・実績・対応分野
 - [事例一覧(一部)](https://likanon.com/works.html): 公開許諾済み27件のWeb制作事例(掲載可のもの、累計は100件以上)
-- [ブログ](https://likanon.com/blog.html): 集客・HP・SEO・Instagram運用に関する270記事以上
+- [ブログ](https://likanon.com/blog.html): 集客・HP・SEO・Instagram運用に関する370記事以上(2026年11月時点)
 - [お問い合わせ](https://likanon.com/#contact): 初回相談無料、Zoom・LINE・メール対応
 
 ## 会社情報
@@ -95,6 +95,68 @@ LIKaNONは、個人事業主・小規模店舗の集客支援を専門とする�
 - [月1000PV達成の実践手順](https://likanon.com/blog/ad-free-hp-1000pv-method)
 - [成約率を上げるコンテンツ](https://likanon.com/blog/ad-free-conversion-content)
 - [記事継続の複利効果](https://likanon.com/blog/ad-free-compound-growth-effect)
+
+## 新着シリーズ(2026年10-11月)
+### 問い合わせ・CVR系(第1波:5本)
+- [問い合わせフォームCVR2倍にする12チェック](https://likanon.com/blog/inquiry-form-cvr-doubling-checklist)
+- [CTAボタン文言15テクニック](https://likanon.com/blog/cta-copywriting-15-techniques)
+- [顧客管理IT補助金 完全申請手順](https://likanon.com/blog/it-subsidy-crm-application-guide)
+- [MEOアカウント停止回避](https://likanon.com/blog/meo-account-suspension-prevention)
+- [ステップメール開封率2倍の7改善](https://likanon.com/blog/step-email-open-rate-doubling)
+
+### 業種・地域SEO系(第2波:5本)
+- [治療院(整体・整骨・鍼灸)集客完全マップ](https://likanon.com/blog/clinic-therapy-marketing-complete-map)
+- [歯科医院HP・SEO完全ガイド](https://likanon.com/blog/dental-clinic-web-seo-complete)
+- [飲食5業態別HP戦略](https://likanon.com/blog/restaurant-5-genres-website-guide)
+- [不動産Web集客 ポータル依存脱却](https://likanon.com/blog/real-estate-independent-web-marketing)
+- [ローカルSEO実践完全マップ](https://likanon.com/blog/local-seo-complete-practice-map)
+
+### 技術SEO・AI検索系(第3波:4本)
+- [サーバー5xxエラー対処とSEO復旧](https://likanon.com/blog/server-5xx-error-seo-recovery)
+- [Googleペナルティ診断とリカバリー](https://likanon.com/blog/google-penalty-diagnosis-recovery)
+- [クロール頻度を上げる10の方法](https://likanon.com/blog/crawl-frequency-improvement-10-methods)
+- [ChatGPT Search / Perplexity に引用される記事設計](https://likanon.com/blog/chatgpt-search-citation-content-design)
+
+### 判断・比較・診断系(第4波:10本)
+- [個人事業主HP失敗5パターン](https://likanon.com/blog/sole-proprietor-hp-failure-5-patterns)
+- [良いHP制作会社の見分け方10](https://likanon.com/blog/good-vs-bad-hp-agency-10-signs)
+- [HP制作費20万円vs80万円比較](https://likanon.com/blog/hp-cost-breakdown-20-vs-80)
+- [HPリニューアルvs新規判断フロー](https://likanon.com/blog/hp-renewal-or-new-decision-flow)
+- [士業HP必須要素12](https://likanon.com/blog/tax-accountant-sr-lawyer-hp-essentials)
+- [ブログ代行完全ガイド](https://likanon.com/blog/small-business-blog-outsourcing-pros-cons)
+- [フリーランスポートフォリオ5構成](https://likanon.com/blog/freelance-portfolio-hp-5-layouts)
+- [問い合わせゼロ原因10診断](https://likanon.com/blog/inquiry-diagnosis-10-self-check)
+- [SNS・HP・広告の最適配分](https://likanon.com/blog/sns-vs-hp-vs-ad-combination-small-business)
+- [HP制作会社乗り換え10チェック](https://likanon.com/blog/hp-maker-change-check-10-points)
+
+### HP集客強化シリーズ(第5波:20本)
+検索流入・心理設計:
+- [検索訪問者の購買心理](https://likanon.com/blog/search-visitor-high-intent-psychology)
+- [比較検討段階HPチェック10要素](https://likanon.com/blog/hp-comparison-stage-user-check-10)
+- [キーワード逆算HP構成](https://likanon.com/blog/hp-page-structure-from-keywords)
+- [HP集客ファネル設計](https://likanon.com/blog/hp-funnel-design-aware-to-inquiry)
+- [ロングテール記事7つの型](https://likanon.com/blog/hp-longtail-content-design-7-patterns)
+
+ページ別の集客設計:
+- [サービスページ11要素テンプレ](https://likanon.com/blog/service-page-copywriting-template)
+- [事例ページ差別化10の型](https://likanon.com/blog/case-study-page-differentiation-10)
+- [料金ページ離脱防止4つの見せ方](https://likanon.com/blog/pricing-page-dropout-prevention-4ways)
+- [お客様の声 書き方・集め方](https://likanon.com/blog/testimonials-page-design-collection)
+- [運営者プロフィール信頼構築8要素](https://likanon.com/blog/company-profile-trust-8-elements)
+
+SNSとHPの連携:
+- [Instagram→HP誘導7パターン](https://likanon.com/blog/instagram-to-hp-7-funnel-patterns)
+- [SNSフォロワーが期待する5要素](https://likanon.com/blog/search-ready-sns-follower-hp-5needs)
+- [SNSアーカイブをHPに蓄積5つの型](https://likanon.com/blog/sns-archive-to-hp-5-templates)
+- [ストーリーズ→HP予約動線](https://likanon.com/blog/instagram-stories-hp-booking-flow)
+- [HP+SNS+LINE最適配分](https://likanon.com/blog/hp-sns-line-3-combination-balance)
+
+問い合わせ獲得の仕組み:
+- [問い合わせ心理ハードル6要素](https://likanon.com/blog/inquiry-psychology-hardle-6-elements)
+- [3タイプ見込み客の導線設計](https://likanon.com/blog/hp-3-visitor-type-branching-cta)
+- [フッターCTA 10パターン](https://likanon.com/blog/hp-footer-cta-10-patterns)
+- [モバイル問い合わせ動線5パターン比較](https://likanon.com/blog/mobile-hp-inquiry-5-flows)
+- [記事リライトで眠った流入復活5手順](https://likanon.com/blog/hp-article-rewrite-5-steps-revival)
 
 ## よくある質問(FAQ)
 

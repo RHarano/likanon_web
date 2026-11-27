@@ -36,6 +36,35 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+# Google Vertex AI / Enterprise Gemini
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# xAI Grok
+User-agent: Grok
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+# Mistral AI
+User-agent: MistralAI-User
+Allow: /
+
+# Omgili (OpenAI 関連・情報収集)
+User-agent: omgili
+Allow: /
+
+User-agent: omgilibot
+Allow: /
+
+# Phind / Kagi(新興AI検索)
+User-agent: PhindBot
+Allow: /
+
+User-agent: KagiBot
+Allow: /
+
 # Microsoft Copilot / Bing AI
 User-agent: bingbot
 Allow: /
