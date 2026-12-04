@@ -1,13 +1,20 @@
-# Credentials - NEVER commit
+# === 絶対にコミットしないもの ===
+
+# サービスアカウントキー(全プロジェクト)
+projects/*/key.json
+projects/*/*.json
+!projects/*/config.example.json
+
+# 実際の設定ファイル
+projects/*/config.json
+
+# レポート出力(機密データ含む可能性)
+projects/*/reports/*/
+!projects/*/reports/.gitkeep
+
+# 旧形式(後方互換保持)
 service-account-key.json
-*.json
-!config.example.json
-!package.json
-
-# Config with real values
 config.json
-
-# Reports (may contain sensitive data)
 reports/*/
 !reports/.gitkeep
 

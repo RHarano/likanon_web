@@ -1,0 +1,8 @@
+{
+  "project_name": "likefit",
+  "service_account_key_path": "./key.json",
+  "ga4_property_id": "PASTE_LIKEFIT_PROPERTY_ID",
+  "gsc_site_url": "sc-domain:likefit.com",
+  "default_period_days": 28,
+  "output_dir": "./reports"
+}

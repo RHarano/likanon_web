@@ -1,5 +1,6 @@
 {
-  "service_account_key_path": "./service-account-key.json",
+  "project_name": "likanon",
+  "service_account_key_path": "./key.json",
   "ga4_property_id": "542462425",
   "gsc_site_url": "sc-domain:likanon.com",
   "default_period_days": 28,
