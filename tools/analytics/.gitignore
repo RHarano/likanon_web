@@ -1,0 +1,18 @@
+# Credentials - NEVER commit
+service-account-key.json
+*.json
+!config.example.json
+!package.json
+
+# Config with real values
+config.json
+
+# Reports (may contain sensitive data)
+reports/*/
+!reports/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
