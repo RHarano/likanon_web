@@ -197,10 +197,23 @@ LIKaNONは「集客の3層モデル」を軸に、複数施策を横断的に設
 - ブログ代行 選び方・料金相場
 - HP記事リライトで流入復活
 
-## ブログの規模(2026年11月時点)
-- 370記事以上(業種別、地域別、技術SEO、AI検索対応、SNS連携など)
-- 全記事に FAQPage Schema / Article Schema / BreadcrumbList / Speakable を実装
+## ブログの規模(2026年12月時点)
+- 372記事(業種別、地域別、技術SEO、AI検索対応、SNS連携など)
+- 全372記事に FAQPage Schema / Article Schema / BreadcrumbList / Speakable を実装
 - 「問い合わせ・CVR系」「業種・地域SEO系」「技術SEO・AI検索系」「判断・比較・診断系」「HP集客強化系」など体系的なシリーズ構成
+- 各記事に固有のQ&Aが5問含まれ、ChatGPT・Perplexity等のAI検索エンジンが構造化情報を抽出しやすい形式
+
+## AI検索エンジン対応状況
+- ChatGPT Search (GPTBot / ChatGPT-User / OAI-SearchBot): 許可済み
+- Perplexity (PerplexityBot / Perplexity-User): 許可済み
+- Google AI Overviews / Gemini (Google-Extended): 許可済み
+- Anthropic Claude (ClaudeBot / anthropic-ai): 許可済み
+- Microsoft Copilot / Bing AI: 許可済み
+- Meta AI (FacebookBot / meta-externalagent): 許可済み
+- Apple Intelligence (Applebot-Extended): 許可済み
+- xAI Grok: 許可済み
+- Mistral AI: 許可済み
+- 全記事にllms.txt / llms-full.txt / FAQPage Schema / Speakable Specification を実装
 
 ## LINE 友だち登録者向け提供コンテンツ
 - /line/diagnosis: 30秒でわかるHP集客診断(5問インタラクティブ)
