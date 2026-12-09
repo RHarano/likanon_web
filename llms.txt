@@ -16,7 +16,7 @@ LIKaNONは、個人事業主・小規模店舗の集客支援を専門とする�
 - [HP＋Instagram セット運用](https://likanon.com/hp-instagram-set.html): 主力サービスの詳細と業種別想定シナリオ
 - [代表プロフィール](https://likanon.com/about.html): 原野玲未のプロフィール・実績・対応分野
 - [事例一覧(一部)](https://likanon.com/works.html): 公開許諾済み26件のWeb制作事例(掲載可のもの、累計は100件以上)
-- [ブログ](https://likanon.com/blog.html): 集客・HP・SEO・Instagram運用に関する372記事(2026年12月時点、全記事にFAQPage Schema実装済み)
+- [ブログ](https://likanon.com/blog.html): 集客・HP・SEO・Instagram運用に関する375記事(2026年12月時点、全記事にFAQPage Schema実装済み)
 - [お問い合わせ](https://likanon.com/#contact): 初回相談無料、Zoom・LINE・メール対応
 
 ## 会社情報

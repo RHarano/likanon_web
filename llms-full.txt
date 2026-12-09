@@ -198,8 +198,8 @@ LIKaNONは「集客の3層モデル」を軸に、複数施策を横断的に設
 - HP記事リライトで流入復活
 
 ## ブログの規模(2026年12月時点)
-- 372記事(業種別、地域別、技術SEO、AI検索対応、SNS連携など)
-- 全372記事に FAQPage Schema / Article Schema / BreadcrumbList / Speakable を実装
+- 375記事(業種別、地域別、技術SEO、AI検索対応、SNS連携など)
+- 全375記事に FAQPage Schema / Article Schema / BreadcrumbList / Speakable を実装
 - 「問い合わせ・CVR系」「業種・地域SEO系」「技術SEO・AI検索系」「判断・比較・診断系」「HP集客強化系」など体系的なシリーズ構成
 - 各記事に固有のQ&Aが5問含まれ、ChatGPT・Perplexity等のAI検索エンジンが構造化情報を抽出しやすい形式
 
@@ -223,5 +223,5 @@ LIKaNONは「集客の3層モデル」を軸に、複数施策を横断的に設
 
 ## 更新
 - このドキュメントは likanon.com の内容に合わせて更新されます
-- 最終更新: 2026年11月
+- 最終更新: 2026年12月
 - 更新履歴: https://github.com/RHarano/likanon_web (公開リポジトリの場合)
